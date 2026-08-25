@@ -7,7 +7,7 @@
   - https://github.com/wcj365/UMBC-Data-Science-Capstone/
   - Read the report template and assignments.
   - Read the presentation requirements.
-  - Get familiar with the [Presentation Schedule](https://docs.google.com/spreadsheets/d/101cTR3qP31rFyiSBdDkBnResngWPRi7uvY7JGtwqUII/edit?usp=sharing).
+  - Get familiar with the [Presentation Schedule](https://docs.google.com/spreadsheets/d/1REaBYuuMZitR4p58ny6AKjzpFLLnBW2fbQEkp9ymCh0/edit?usp=sharing).
   - Browse projects from students of previous semesters
 
 ## Time/Location
@@ -28,9 +28,9 @@ To send email to all students and instructors, use this email address:
 
 - UMBC-DATA606-FALL-2026@googlegroups.com
 
-## Presentaion Schedule
+## Presentation Schedule
 
-- https://docs.google.com/spreadsheets/d/101cTR3qP31rFyiSBdDkBnResngWPRi7uvY7JGtwqUII/edit?usp=sharing
+- [https://docs.google.com/spreadsheets/d/101cTR3qP31rFyiSBdDkBnResngWPRi7uvY7JGtwqUII/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1REaBYuuMZitR4p58ny6AKjzpFLLnBW2fbQEkp9ymCh0/edit?usp=sharing)
 - Please update:
   - The "Topic" column: Your topic/title for the capstone project.
   - The "GitHub Repo" column: The link to your personal GitHub repository created for the capstone project
