@@ -12,8 +12,8 @@
 
 ## Time/Location
 
-- Tuesdays 6PM - 8:40PM
-- Online vis WebEx: https://umbc.webex.com/meet/jaywang
+- Thursdays, 7:10PM - 9:40PM
+- Online via WebEx: https://umbc.webex.com/meet/jaywang
 
 ## Instructor
 
@@ -26,7 +26,7 @@
 
 To send email to all students and instructors, use this email address:
 
-- UMBC-DATA606-SUMMER-2026@googlegroups.com
+- UMBC-DATA606-FALL-2026@googlegroups.com
 
 ## Presentaion Schedule
 
