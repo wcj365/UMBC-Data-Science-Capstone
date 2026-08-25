@@ -30,7 +30,7 @@ To send email to all students and instructors, use this email address:
 
 ## Presentation Schedule
 
-- [https://docs.google.com/spreadsheets/d/101cTR3qP31rFyiSBdDkBnResngWPRi7uvY7JGtwqUII/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1REaBYuuMZitR4p58ny6AKjzpFLLnBW2fbQEkp9ymCh0/edit?usp=sharing)
+- https://docs.google.com/spreadsheets/d/1REaBYuuMZitR4p58ny6AKjzpFLLnBW2fbQEkp9ymCh0/edit?usp=sharing
 - Please update:
   - The "Topic" column: Your topic/title for the capstone project.
   - The "GitHub Repo" column: The link to your personal GitHub repository created for the capstone project
